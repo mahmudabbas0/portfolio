@@ -1,6 +1,8 @@
 # Projects | المشاريع
 
-[English](#hesabati) · [العربية](#حساباتي)
+**Projects** · [Hesabati](#hesabati) · [SCSN Studio](#scsn-studio)
+
+**العربية** · [حساباتي](#حساباتي) · [استوديو SCSN](#استوديو-scsn)
 
 ## Hesabati
 
@@ -30,3 +32,31 @@ Cash register and remittance history with sample data.
   <img src="hesabati/cash-register.png" width="310" alt="Hesabati cash register showing currency balances">
   <img src="hesabati/remittances.png" width="310" alt="Hesabati remittance history showing incoming and outgoing transactions">
 </p>
+
+---
+
+## SCSN Studio
+
+A native Windows application for editing scanned documents, acquiring pages from physical scanners, and sending edited pages to other applications through a virtual TWAIN scanner.
+
+- **Document editing:** import images or PDF files, crop and resize pages, rotate or reorder them, and export the result as a multipage PDF.
+- **Scanner integration:** acquire pages from USB or Wi-Fi scanners through Windows Image Acquisition (WIA), then make the edited pages available to compatible TWAIN applications.
+- **Implementation:** native C++20 for Windows 10 and 11, with x86 and x64 builds.
+
+## استوديو SCSN
+
+تطبيق Windows أصلي لتحرير المستندات ومسحها ضوئيًا وإرسال الصفحات المحرّرة إلى برامج أخرى عبر ماسح TWAIN افتراضي.
+
+- **تحرير المستندات** يستورد الصور وملفات PDF ويتيح قص الصفحات وتحجيمها وتدويرها وترتيبها، ثم تصديرها إلى PDF متعدد الصفحات.
+- **تكامل الماسحات** يدعم أجهزة USB وWi-Fi عبر واجهة WIA في Windows، ويتيح إرسال الصفحات إلى البرامج المتوافقة مع TWAIN.
+- **التقنيات** C++20 على Windows 10 و11، مع إصدارات x86 وx64.
+
+### SCSN Studio screenshots | صور استوديو SCSN
+
+Document editor with a synthetic sample and scanner selection with sample device names.
+
+محرّر المستندات بصفحة تجريبية، ونافذة اختيار الماسح بأسماء أجهزة تجريبية.
+
+![SCSN Studio document editor](scsn-studio/document-editor.png)
+
+![SCSN Studio scanner selection](scsn-studio/scanner-picker.png)
