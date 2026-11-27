@@ -1,8 +1,8 @@
 # Projects | المشاريع
 
-**Projects** · [Hesabati](#hesabati) · [SCSN Studio](#scsn-studio)
+**Projects** · [Hesabati](#hesabati) · [SCSN Studio](#scsn-studio) · [Mobix](#mobix)
 
-**العربية** · [حساباتي](#حساباتي) · [استوديو SCSN](#استوديو-scsn)
+**العربية** · [حساباتي](#حساباتي) · [استوديو SCSN](#استوديو-scsn) · [موبيكس](#موبيكس)
 
 ## Hesabati
 
@@ -60,3 +60,28 @@ Document editor with a synthetic sample and scanner selection with sample device
 ![SCSN Studio document editor](scsn-studio/document-editor.png)
 
 ![SCSN Studio scanner selection](scsn-studio/scanner-picker.png)
+
+---
+
+## Mobix
+
+A Windows desktop app for mobile phone shops and repair businesses. It brings inventory, sales, purchases and expenses, device intake, repairs, customer balances, and reports into one workspace.
+
+- **Inventory** supports barcode lookup, stock adjustments, categories, and multilingual product names.
+- **Shop workflows** include device intake, repairs, customer balances, and configurable receipts.
+- **Implementation** uses C#, .NET 10, WPF, EF Core, and MySQL. The interface supports Arabic, English, and Turkish.
+
+## موبيكس
+
+تطبيق Windows لإدارة محلات الموبايل والصيانة. يجمع المخزون والمبيعات والمشتريات والمصروفات، واستلام الأجهزة والصيانة، وذمم العملاء والتقارير.
+
+- يدعم المخزون البحث بالباركود والتصنيفات وتعديل الكميات وأسماء الأصناف بلغات متعددة.
+- يستخدم C# و.NET 10 وWPF وEF Core وMySQL، مع واجهة بالعربية والإنجليزية والتركية.
+
+### Mobix screenshots | صور موبيكس
+
+Dashboard and inventory editor with a sample product.
+
+![Mobix dashboard with Arabic navigation](mobix/dashboard.png)
+
+![Mobix inventory editor with a sample product](mobix/inventory-editor.png)
